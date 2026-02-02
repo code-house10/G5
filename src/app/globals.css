@@ -1,0 +1,155 @@
+/* Custom global styles and RTL overrides */
+body {
+  font-family: 'Cairo', sans-serif;
+}
+
+/* RTL Adjustments matching original index-ar.html */
+.ca-main-menu-2 ul li {
+  text-align: right;
+}
+
+.ca-offcanvas-wrapper {
+  right: 0;
+  left: auto;
+}
+
+.ca-offcanvas-close {
+  margin-right: auto;
+  margin-left: 0;
+}
+
+.ca-sm-single-item-4-content {
+  padding-right: 15px;
+}
+
+.ca-about-2-contact {
+  margin-right: 30px;
+}
+
+.ca-slider-2-video {
+  margin-right: 30px;
+}
+
+.ca-service-slier-2 .slick-prev {
+  right: -50px;
+  left: auto;
+}
+
+.ca-service-slier-2 .slick-next {
+  left: -50px;
+  right: auto;
+}
+
+/* Mobile menu icon positioning - left side for RTL */
+@media (max-width: 991.98px) {
+  .ca-header-action-item {
+    position: absolute;
+    left: 15px;
+    right: auto;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  .header-2 .container {
+    position: relative;
+  }
+}
+
+/* FAQ section right alignment for mobile */
+@media (max-width: 991.98px) {
+
+  .ca-faq-area .ca-sec-content-2,
+  .ca-faq-area .ca-sec-content-2 h2,
+  .ca-faq-area .ca-sec-content-2 h5,
+  .ca-faq-area .ca-sec-content-2 p,
+  .ca-faq-area .accordion-button,
+  .ca-faq-area .ca-accordion-body p {
+    text-align: right !important;
+  }
+
+  .ca-faq-area .accordion-button {
+    padding-right: 1rem;
+    padding-left: 2.5rem;
+  }
+
+  .ca-faq-area .accordion-button::after {
+    margin-right: auto;
+    margin-left: 0;
+    position: absolute;
+    left: 1rem;
+    right: auto;
+  }
+}
+
+/* Blog posts vertical alignment */
+.ca-blog-box-2 {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+}
+
+.ca-blog-box-2 .ca-team-img {
+  flex-shrink: 0;
+}
+
+.ca-blog-box-2 .ca-blog-box-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding-right: 20px;
+}
+
+.ca-blog-box-2 .ca-b-meta {
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+  margin-bottom: 10px;
+  min-height: 24px;
+  align-items: center;
+}
+
+.ca-blog-box-2 .ca-blog-title {
+  margin-top: 0;
+  margin-bottom: 10px;
+  min-height: 48px;
+}
+
+.ca-blog-box-2 .ca-blog-box-content>p {
+  margin-bottom: 10px;
+  min-height: 40px;
+}
+
+.ca-blog-box-2 .blog-rearmore {
+  margin-top: auto;
+}
+
+@media (max-width: 767.98px) {
+  .ca-blog-box-2 {
+    flex-direction: column;
+  }
+
+  .ca-blog-box-2 .ca-blog-box-content {
+    padding-right: 0;
+    padding-top: 15px;
+  }
+
+  .ca-blog-box-2 .ca-b-meta {
+    flex-wrap: wrap;
+  }
+}
+
+/* Hero Slider Visibility Override for React-Slick */
+.slider-for .slick-slide.slick-active .slider-2 .ca-slider-content-2 .ca-section-subtitle,
+.slider-for .slick-slide.slick-active .slider-2 .ca-slider-content-2 .ca-slider-heading,
+.slider-for .slick-slide.slick-active .slider-2 .ca-slider-content-2 .slider-sub-content,
+.slider-for .slick-slide.slick-active .slider-2 .ca-slider-content-2 .ca-slider-2-btn,
+.slider-for .slick-slide.slick-active .slider-2 .ca-slider-team {
+  opacity: 1 !important;
+  visibility: visible !important;
+  transform: none !important;
+}
+
+/* Slick slider minimum height */
+.slider-2 {
+  min-height: 600px;
+}
